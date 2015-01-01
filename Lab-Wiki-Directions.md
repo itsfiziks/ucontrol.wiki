@@ -23,5 +23,9 @@ volatile stateType prevState;
 ```
 
 ## Issues with Hardware
+We found that the batteries provided by the stock room are not very reliable. Thus, we bought this [these batteries](http://www.bestbuy.com/site/dynex-lithium-ion-battery-for-most-micro-usb-enabled-devices-amethyst/7435132.p?id=1219270930847&skuId=7435132&ref=06&loc=01&ci_src=14110944&ci_sku=7435132&extensionType=pla_multichannel:g&s_kwcid=PTC!pla!!!80820838039!g!!55971784335&kpid=7435132&k_clickid=12ff06b8-c2e7-f068-0a75-00000022478e&kpid=7435132&lsft=ref:212,loc:1&ksid=12ff06b8-c2e7-f068-0a75-00000022478e&ksprof_id=10&ksaffcode=7697&ksdevice=c). This battery works well with the PIC24F microcontroller as long as you create a USB-to-DC poewr adapter as well. You can get one of these from the stock room if necessary.
 
 ## Procedure Clarifications
+In Part 2 of the Lab 1, it was not clear... This is what it is really asking... This is an example of what that looks like..
+
+## LCD API
