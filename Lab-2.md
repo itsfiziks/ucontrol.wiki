@@ -10,9 +10,9 @@ Please include the lab 2 Wiki here.
 ```c
 c = keypadScan();
 if(c == -1){
-state = waitForPress;
+     state = waitForPress;
 }
 else{
-state = waitForRelease;
+     state = waitForRelease;
 }
 ```
