@@ -20,3 +20,14 @@ Go to tools > download PICKIT3 OS. This will open a browser look for a file. In 
 Then, connect the PICKit to your board. Select PIC24F as a target device in the PICKit 3 stand-alone programmer. Next, read from the device. Then verify the device. Then, you should be able to change the mode of the programmer back to MPLAB mode. 
 
 Exit the program and try to use the PICKit 3 again. 
+
+**Problem:**
+After trying to program in MPLAB X IDE using the PICKit 3, I get this error:
+
+```
+Communications tool not available, not working, or something.
+```
+
+**Solution:**
+
+Right click on the project. Go to properties. In the left panel, click PICKit 3. Click reset in the upper right hand corner of the window and then press 'apply.' Try programming the device again.
