@@ -21,6 +21,9 @@ Then, connect the PICKit to your board. Select PIC24F as a target device in the 
 
 Exit the program and try to use the PICKit 3 again. 
 
+**Student Edit:** Note that if this **doesn't fix** the problem, and the Connection Fails in MPLAB X, that you should manually go back in the stand-alone programmer > tools > Revert to MPLAB mode.
+I was stuck for a couple of hours trying everything to get MPLAB X to actually Debug with my PICkit 3, and this was the only thing that would fix it.
+
 **Problem:**
 After trying to program in MPLAB X IDE using the PICKit 3, I get this error:
 
