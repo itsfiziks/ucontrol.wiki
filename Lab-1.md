@@ -8,9 +8,14 @@ It is not really a big issue but when doing the pre-lab we were not too sure fro
 
 When initializing the LCD if the LCD only displays solid bars on top or displays some solid bars and the cursor is blinking when it should not, or if there is any problem when initializing the LCD you should check all your hexadecimal numbers used as well as any bitwise operators, make sure you are using the correct one. One problem our group had was that we used an 'or' operator where we should have used an 'and'.
 
-      
-
-
+` void writeFourBits(unsigned char word, unsigned int commandType, unsigned int delayAfter, unsigned int lower)`
+`{`
+    `if(lower){`
+        `LCD_DATA=(0x0FFF & LCD_DATA) | ((word | 0x0F)<<12);`
+    `}`
+   `else{`
+         `LCD_DATA=(0x0FFF & LCD_DATA) | ((word | 0xF0)<<8);`
+   `}`
 
 
 
