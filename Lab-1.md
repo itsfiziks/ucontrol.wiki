@@ -6,7 +6,7 @@ It is not really a big issue but when doing the pre-lab we were not too sure fro
 
 **Lab 1 Part 2 Software issue:**
 
-When initializing the LCD if the LCD only displays solid bars on top or displays some solid bars and the cursor is blinking when it should not, or if there is any problem when initializing the LCD you should check all your hexadecimal numbers used as well as any bitwise operators, make sure you are using the correct one. One problem our group had was that we used an 'or' operator where we should have used an 'and'. The problem in our code was that there used to be '|'s where the '&'s with asterisks around are at.
+When initializing the LCD if the LCD only displays solid bars on top or displays some solid bars and the cursor is blinking when it should not, or if there is any problem when initializing the LCD you should check all your hexadecimal numbers used as well as any bitwise operators, make sure you are using the correct one. One problem our group had was that we used an 'or' operator where we should have used an 'and'. The problem in our code was that there used to be '|'s where the '&'s with asterisks around are at. This caused our LCD to initialize incorrectly.
 
 ```c
  void writeFourBits(unsigned char word, unsigned int commandType, unsigned int delayAfter, unsigned int lower)
