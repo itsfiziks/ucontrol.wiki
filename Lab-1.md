@@ -12,10 +12,10 @@ When initializing the LCD if the LCD only displays solid bars on top or displays
  void writeFourBits(unsigned char word, unsigned int commandType, unsigned int delayAfter, unsigned int lower)
 {
     if(lower){
-        LCD_DATA=(0x0FFF & LCD_DATA) | ((word | 0x0F)<<12);
+        LCD_DATA=(0x0FFF & LCD_DATA) | ((word **&** 0x0F)<<12);
     }
    else{
-        LCD_DATA=(0x0FFF & LCD_DATA) | ((word | 0xF0)<<8);
+        LCD_DATA=(0x0FFF & LCD_DATA) | ((word **&** 0xF0)<<8);
    }
 ```
 
