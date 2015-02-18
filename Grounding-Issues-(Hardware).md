@@ -1,0 +1,5 @@
+During the construction of the main circuit, we encountered an issue where the button was no being registered, the Interrupt flag never raises, and after line by line decoding we noticed that software was not the issue. As can be seen in the picture, we have a black wire running from our button to a ground pin on the development board itself. What we noticed is that the prototyping area actually has two ground locations but **ONLY ONE** actually is a ground that can be used with this particular configuration. 
+
+<a href="http://imgur.com/SIafU71"><img src="http://i.imgur.com/SIafU71.jpg" title="source: imgur.com" /></a>
+
+The ground we have connected above is the only valid configuration when using the header pins that were soldered on the prototyping area. The other ground, at the far end of the board will not work as a 5v ground. This issue is not in the datasheet.
