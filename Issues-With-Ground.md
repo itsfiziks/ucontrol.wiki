@@ -1,4 +1,4 @@
 While prototyping on the development board, we  had hardware difficulties at various points causing unpredictable behavior, or some times complete non-functionality. We learned that the "GND" areas in the development area on the board are not the same as the black ground pin above RP1, i.e. they are not all at the same reference voltage and should not be used in prototyping. To confirm we used the DMM to check to see if these various GND pins were electrically connected, and indeed they were not. 
 The ground pin above RP1 is at the same reference voltage as the microcontroller itself and should be used as the reference in lab 1. See below: (Red means we found these pins or terminals problematic, blue means they worked).
 
-![](https://drive.google.com/file/d/0B2ClZvFI8oVkZXBHZDVMbWhHbTg/view?usp=sharing)
+![dBoard](https://drive.google.com/file/d/0B2ClZvFI8oVkZXBHZDVMbWhHbTg/view?usp=sharing)
