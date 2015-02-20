@@ -19,7 +19,8 @@ When initializing the LCD if the LCD only displays solid bars on top or displays
    }
 ```
 
-**Part 2: LCD display **
+
+**Part 2 LCD Display:**
 
 If your LCD display displays "c", then "**ello!**", and then "hello!" and you believe your code is correct, try to add some code right before you type the first hello.
 
