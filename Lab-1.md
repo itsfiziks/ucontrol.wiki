@@ -38,3 +38,6 @@ If your LCD display displays "c", then "**ello!**", and then "hello!" and you be
 **Part1 Error:**
 When we were initially connecting the switch to the board, the switch was not doing anything. Then we realized that we had short circuited the switch so that voltage was constantly running through the switch at all times.
 Also we didn't enable the pull-up resistor in our software causing the pin to be a floating pin.
+
+**Part2 Error:**
+An issue that we encountered was we were not able to get the LCD to initialize. We didn't initialize the enable changes as well as the command type changes. Once we corrected this, we still had a few issues that took us awhile to fix. Our delays were not working, which was causing the LCD not to work. Make sure that you have your delays working!!
