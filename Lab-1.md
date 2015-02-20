@@ -41,3 +41,6 @@ Also we didn't enable the pull-up resistor in our software causing the pin to be
 
 **Part2 Error:**
 An issue that we encountered was we were not able to get the LCD to initialize. We didn't initialize the enable changes as well as the command type changes. Once we corrected this, we still had a few issues that took us awhile to fix. Our delays were not working, which was causing the LCD not to work. Make sure that you have your delays working!!
+
+**Part3 Error:** 
+When we were trying to build our project we encountered a very odd error. We were receiving an "unexpected token" error for the typedef and CONFIG statements at the beginning of our main.c file. After trying to debug the issue, we eventually made a copy of the project and manually rebuilt the project. This time the project was built line by line(and tested line by line) which eventually lead to the whole project running and working correctly in the end.
