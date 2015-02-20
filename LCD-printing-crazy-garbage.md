@@ -11,10 +11,10 @@ To write to the LCD we use:
 
 Finally, we determined the problem:
 
-`#define UPPER 1
-#define LOWER 0`
+`#define UPPER 1`
+`#define LOWER 0`
 
 was supposed to be:
 
-`#define UPPER 0
-#define LOWER 1`
+`#define UPPER 0`
+`#define LOWER 1`
