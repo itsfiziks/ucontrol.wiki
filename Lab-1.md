@@ -24,7 +24,6 @@ Part 2: LCD display
 If your LCD display displays "c", then "**ello!**", and then "hello!" and you believe your code is correct, try to add some code right before you type the first hello.
 
 `moveCursorLCD(0, 0);
-    
 printStringLCD("Hello!");`
 
 
