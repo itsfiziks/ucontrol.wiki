@@ -19,10 +19,13 @@ When initializing the LCD if the LCD only displays solid bars on top or displays
    }
 ```
 
-Part 2: LCD display 
+**Part 2: LCD display **
 
 If your LCD display displays "c", then "**ello!**", and then "hello!" and you believe your code is correct, try to add some code right before you type the first hello.
 
 `moveCursorLCD(0, 0);                                                                                printStringLCD("Hello!");`
 
+
+**Part 3 Error:**
+ When connecting the circuit for part 3 our group ran into a problem. Nothing worked as it should have. The problem was that the cable that was supposed to be connected to the 5V source was not connected at the right place. If nothing works and it did before, be sure to double check the connections in your circuit.
 
