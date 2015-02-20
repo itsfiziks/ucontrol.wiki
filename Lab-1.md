@@ -34,3 +34,7 @@ If your LCD display displays "c", then "**ello!**", and then "hello!" and you be
 **Part 3 Error:**
  When connecting the circuit for part 3 our group ran into a problem. Nothing worked as it should have. The problem was that the cable that was supposed to be connected to the 5V source was not connected at the right place. If nothing works and it did before, be sure to double check the connections in your circuit.
 
+
+**Part1 Error:**
+When we were initially connecting the switch to the board, the switch was not doing anything. Then we realized that we had short circuited the switch so that voltage was constantly running through the switch at all times.
+Also we didn't enable the pull-up resistor in our software causing the pin to be a floating pin.
