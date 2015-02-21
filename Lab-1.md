@@ -41,11 +41,13 @@ void delayUs(unsigned int delay)
     TMR2 = 0; //According to the datasheet this should be reset automatically, but it does not sometimes.
     PR2 = delay*ONE_MICROSECOND; //Period register value calculated from lecture
     T2CONbits.TCKPS = 0; //prescalar 1
+
+****************************************************************************************************************
+
 **Lab 1 5V source:**
 
 It is not really a big issue but when doing the pre-lab we were not too sure from where the source for the 5V would be coming from. It is located in the jumper switch labeled JP2, there are 3 pins and the 5V source comes out from the left-most pin. For our ground we used pin 8 on the development board.
 
-****************************************************************************************************************
 **Part 1 problem:**
 
 When testing our code for the LED circuit, one of the LEDs turned on but when the switch was pressed nothing happened. The problem was that the input cable for the switch was connected at the wrong pin. The switch should be connected to pin 6 on the development board.
