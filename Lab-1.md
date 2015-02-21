@@ -28,11 +28,24 @@ It turned out the the way this function was called was incorrectly formatted. On
 Another problem that was faced during this part of the lab, was the fact that there was too much noise when it came to the switch pressing. As a result a capacitor was added to the design to aide the switch and make it more stable. The capacitor in parallel with the switch served to filter high frequencies resulting from the pressing of  the switch. 
 
 ****************************************************************************************************************
+PART 2 BY MIGUEL GARCIA AND TEAM 209.
 
+In the second part of the lab, there was an initial concern with the instructions. It was asked to “list the relevant control registers for controlling the LEDs in Part 2 of Lab1”. However the lab procedure for Part 2 asked to interface an LCD screen to display any character string specified. Therefore it was concluded that what the Pre-lab had a typo and it actually was referring to the LCD and not the LED. 
+
+
+While working of the software for this part of the lab there were some challenges faced. There was trouble using 256 as the prescaler value to calculate appropriate value for PR2 using the formula (F_CY*TIME_DELAY)/PRESCALAR - 1 with one micro delay, in the  delayUs function. Through hand calculations it was soon discovered that when calculating the period register with the values of 256 as the prescaler and microsecond delay the PR value turned out to be negative. To fix this problem, a prescaler of 1 with a microsecond delay, obtaining the the value of 14. The number of delay*14 was then  stored in PR2 as shown below:
+
+```c
+void delayUs(unsigned int delay)
+{
+    TMR2 = 0; //According to the datasheet this should be reset automatically, but it does not sometimes.
+    PR2 = delay*ONE_MICROSECOND; //Period register value calculated from lecture
+    T2CONbits.TCKPS = 0; //prescalar 1
 **Lab 1 5V source:**
 
 It is not really a big issue but when doing the pre-lab we were not too sure from where the source for the 5V would be coming from. It is located in the jumper switch labeled JP2, there are 3 pins and the 5V source comes out from the left-most pin. For our ground we used pin 8 on the development board.
 
+****************************************************************************************************************
 **Part 1 problem:**
 
 When testing our code for the LED circuit, one of the LEDs turned on but when the switch was pressed nothing happened. The problem was that the input cable for the switch was connected at the wrong pin. The switch should be connected to pin 6 on the development board.
