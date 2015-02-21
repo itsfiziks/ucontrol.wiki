@@ -46,12 +46,12 @@ void delayUs(unsigned int delay)
 ****************************************************************************************************************
 PART 3 BY MIGUEL GARCIA AND TEAM 209
 
-In this last section of the lab several software complications were faced while trying to  display  the state  all 16 characters to be used. To fix this problem, the time display was also added so that the state would only take the top 8 characters of the LCD. 
-infinite running display -  
-numbers and letters displayed
-displaying running state even when pressed 
-Timer- pr value changed
-Switch releasing - ISR 
+In this last section of the lab several software complications were faced while trying to display  the state all 16 characters to be used. To fix this problem, the time display was also added so that the state would only take the top 8 characters of the LCD, and the numbers take the rest of the characters. 
+At first six 4 numbers were passed to the function: minutes, seconds, tenths and hundredths. This made the LCD start displaying character instead of numbers after 9 because the ASCII value of 10 is not the number 10. To fix this, two more volatile variables were created and used in the timer ISR to count minute tens and second tens. After this change the getTimeString() function now takes six arguments for displaying the second line of the LCD.
+After the switch was pressed to change states from “Running” to “Stopped”, The LCD did not display the correct word on the first line only sometimes. This was fixed by refreshing the first line 10 times and then only updating the second line for the time. The reason for this might have been some timing issues that made the writing “Running” and “Stopped” function to stop executing.
+Another issue was that Timer 1 was being used to cause a delay of 5 milliseconds. But Timer 1 is also used for counting the time that will be displayed on the LCD. The problem was that by calling the delay function the PR value was being changed, and then the timer was being turned off. So it looked like the program stopped running because it stopped updating the time. After that the delay function was just not called because the capacitor in hardware is debouncing the circuit, so no need to delay to debounce.
+The CNInterrupt was executing code on the “RELEASED” state of the switches, and since there are two switches, when one is being pressed the other one is in its release state. This caused code execution that was not intended, such as changing states with the “RB5” switch. This was fixed by executing the code corresponding to each switch on the button press instead of release.
+
 
 *********************************************************************************************************
 
