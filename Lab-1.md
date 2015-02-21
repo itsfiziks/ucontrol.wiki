@@ -1,5 +1,34 @@
 # Lab 1
 
+PART 1 BY MIGUEL GARCIA AND TEAM 209.
+
+For part one, it was asked to design a circuit containing two LEDs and an external switch so that for every time the switch is pressed there would be an alternation between which LED is illuminated. 
+
+After the Hardware Designer completed the detailed schematics pertaining to the connections, the Quality Assurance member tested the components that were required for the design implementation. 
+
+It was discovered by the Quality Assurance member that the lower right side ground of the board was not not working. This was noticed by measuring the potential difference across the power pin of 5V (JP5) and ground. It was then decided to use pin 7 as ground for the circuit. 
+
+After every hardware test was complete and every component was working properly, the code was implemented on the board. The implementation did not proceed as expected, for none of the LEDs would turn on. After almost two hours of troubleshooting, the problem was found and resolved. It was this section in the program that was preventing the right implementation. 
+
+
+```c
+int main(void)
+{
+    CurrState = run;
+   void initLEDs();
+   void initSW2();
+   while(1){
+   ….
+   }
+}
+```
+
+It turned out the the way this function was called was incorrectly formatted. One can see that the void inside of the main did not allow the main function to execute accordingly.   
+
+Another problem that was faced during this part of the lab, was the fact that there was too much noise when it came to the switch pressing. As a result a capacitor was added to the design to aide the switch and make it more stable. The capacitor in parallel with the switch served to filter high frequencies resulting from the pressing of  the switch. 
+
+****************************************************************************************************************
+
 **Lab 1 5V source:**
 
 It is not really a big issue but when doing the pre-lab we were not too sure from where the source for the 5V would be coming from. It is located in the jumper switch labeled JP2, there are 3 pins and the 5V source comes out from the left-most pin. For our ground we used pin 8 on the development board.
