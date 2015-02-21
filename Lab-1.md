@@ -44,6 +44,16 @@ void delayUs(unsigned int delay)
 ```
 
 ****************************************************************************************************************
+PART 3 BY MIGUEL GARCIA AND TEAM 209
+
+In this last section of the lab several software complications were faced while trying to  display  the state  all 16 characters to be used. To fix this problem, the time display was also added so that the state would only take the top 8 characters of the LCD. 
+infinite running display -  
+numbers and letters displayed
+displaying running state even when pressed 
+Timer- pr value changed
+Switch releasing - ISR 
+
+*********************************************************************************************************
 
 **Lab 1 5V source:**
 
