@@ -16,8 +16,10 @@ scan keypad function after that everything seems to work right.
 `disable interrupts for the whole board while scanning`
 
 
- `CNENABLE = DISABLE;  
-             `
+ `CNENABLE = DISABLE;  `
+
+
+
 `//in this part we used the scan function to scan the rows`
 `and after that we re enable the CN interrupts for the whole board.`
 
