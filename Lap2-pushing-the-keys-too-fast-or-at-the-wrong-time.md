@@ -3,8 +3,11 @@ Problem: We had a problem where if we pushed the keys too fast or at the wrong t
 Solution: To fix it, we just added this to the press debounce state:
 
 `if(key == -1){
+
                     nextState = keyRelease;
+
                     break;
+
                 }`
 
 basically, it means that if the scan keypad returns a -1, then we just assume the key was released while it was scanning, so instead of registering the keypress just skip it and go to the release debounce state so that the finite state machine doesn't get confused.
