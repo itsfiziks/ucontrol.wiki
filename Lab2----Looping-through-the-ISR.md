@@ -11,8 +11,10 @@ scan keypad function after that everything seems to work right.
 `#define ENABLE 1`
 
 `#define DISABLE 0`
+
 `//basically this is what we did`
 `//Disable interrupts for the whole board while scanning`
+
 
  `CNENABLE = DISABLE;               `
 `//in this part we used the scan function to scan the rows`
