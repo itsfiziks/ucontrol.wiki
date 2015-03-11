@@ -20,7 +20,7 @@ scan keypad function after that everything seems to work right.
 
 
 
-`//in this part we used the scan function to scan the rows`
+`//in this part we scan the rows`
 `and after that we re enable the CN interrupts for the whole board.`
 
 `CNENABLE = ENABLE;               `
