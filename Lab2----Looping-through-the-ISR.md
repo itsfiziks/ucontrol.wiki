@@ -13,11 +13,12 @@ scan keypad function after that everything seems to work right.
 `#define DISABLE 0`
 
 `//basically this is what we did`
-`//Disable interrupts for the whole board while scanning`
+`disable interrupts for the whole board while scanning`
 
 
- `CNENABLE = DISABLE;               `
+ `CNENABLE = DISABLE;  
+             `
 `//in this part we used the scan function to scan the rows`
-`//and after that we re enable the CN interrupts for the whole board.`
+`and after that we re enable the CN interrupts for the whole board.`
 
 `CNENABLE = ENABLE;               `
