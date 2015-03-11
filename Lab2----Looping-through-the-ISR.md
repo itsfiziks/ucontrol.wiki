@@ -6,17 +6,17 @@ Solution: We fixed this problem by disabling the interrupts for the board before
 into the scan keypad function and then re-enabling the interrupts after exiting the
 scan keypad function after that everything seems to work right.
 
-`#define CNENABLE IEC1bits.CNIE`
+`#define CNENABLE IEC1bits.CNIE
 
-`#define ENABLE 1`
+ #define ENABLE 1
 
-`#define DISABLE 0`
+ #define DISABLE 0
 
-`//basically this is what we did`
-`disable interrupts for the whole board while scanning`
+ //basically this is what we did
+ disable interrupts for the whole board while scanning
 
 
- `CNENABLE = DISABLE;  `
+ CNENABLE = DISABLE;  `
 
 
 
