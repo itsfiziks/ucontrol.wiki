@@ -21,3 +21,14 @@ There were not too many issues in part 1. One issue was the ADC not working prop
 Bigger issues arose in part 2. The one major issue that took place besides deciding how to make the lab work the way described in the lab procedure was an issue of changing states. Whenever a change in state was made by button-press, the ADC value would freeze, the LCD would display a constant number no matter what setting the potentiometer was turned to, and the motors would run at the speed they were at regardless of the potentiometer. Another problem cause by the same issue was that the LCD would print random characters on reset and would only sometimes work. A great suggestion was made that maybe the delay functions were colliding -- the same delay functions used by the LCD functions utilized timer1 while button de-bouncing was also using that same delay function. It seemed like timer1 was being called at times from different places -- this was especially an issue because the LCD needed to print so frequently based on ADC buffer readings. Initializing timer4 to be used as a delaying timer to separate timer uses fixed this issue and everything was resolved from there with no further issues.
 
 
+
+
+#Group 213
+Part 1:
+Pin 17(PWM) does not work right when pickit 3 is connected to J6. 
+No voltage was detected on pin 17 when pickit 3 is connected. When pickit 3 was removed the DMM read the right voltages.
+
+LCD contrast was controlled by the potentiometer and when the potentiometer voltage reached about 1.2 Volts the display was not visible. We solved the problem by connecting the LCD pin 3 to PIC24F pin 8(ground). The LCD was now visible on any voltage value. 
+
+Part2:
+The pins for PWM were not working properly and the issue was solved by testing different pins. For example some of the non-working pins were: 4,5,9,10,11,21.
