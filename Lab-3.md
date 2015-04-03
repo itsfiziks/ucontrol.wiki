@@ -25,8 +25,7 @@ Bigger issues arose in part 2. The one major issue that took place besides decid
 
 #Group 213
 ###Part 1:
-Pin 17(PWM) does not work right when pickit 3 is connected to J6. 
-No voltage was detected on pin 17 when pickit 3 is connected. When pickit 3 was removed the DMM read the right voltages.
+Pin17(PWM)controls the left wheel speed and does not work correctly when pickit 3 is connected to J6. No voltage was detected on pin 17 when pickit 3 is connected. When programming the device make sure you programmed it on stand alone mode and remove the pickit3.
 
 LCD contrast was controlled by the potentiometer and when the potentiometer voltage reached about 1.2 Volts the display was not visible. We solved the problem by connecting the LCD pin 3 to PIC24F pin 8(ground). The LCD was now visible on any voltage value. 
 
