@@ -25,7 +25,16 @@ Bigger issues arose in part 2. The one major issue that took place besides decid
 
 #Group 213
 ###Part 1:
-Pin17(PWM)controls the left wheel speed and does not work correctly when pickit 3 is connected to J6. No voltage was detected on pin 17 when pickit 3 is connected. When programming the device make sure you programmed it on standalone mode and remove the pickit3.
+Pin17(PWM)controls the left wheel speed and does not work correctly when pickit 3 is connected to J6. No voltage was detected on pin 17 when pickit 3 is connected. When programming the device make sure you programmed it on stand-alone mode and remove the pickit3. Here are the procedures that we used to program it in stand-alone mode:
+
+(LAB 0)
+Procedures:
+1. Place SW2 on the 16-Bit 28-Pin Starter Development Board is in the “PROGRAM” position.
+2. Click on to program your device
+3. Once programming is complete, SW2 must be switched back to the “USB/Debug” position for UART communication via the USB bridge. Otherwise, nothing will appear in your terminal.
+4. At this point, you can remove the PICkit3 connected to J6 of the board.
+5. If your program is still working this means you have successfully program your device in the stand-alone operation.
+6. Push the “RESET” switch if you want your board to start working.
 
 LCD contrast was controlled by the potentiometer and when the potentiometer voltage reached about 1.2 Volts the display was not visible. We solved the problem by connecting the LCD pin 3 to PIC24F pin 8(ground). The LCD was now visible on any voltage value. 
 
