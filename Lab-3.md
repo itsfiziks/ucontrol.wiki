@@ -31,4 +31,4 @@ No voltage was detected on pin 17 when pickit 3 is connected. When pickit 3 was 
 LCD contrast was controlled by the potentiometer and when the potentiometer voltage reached about 1.2 Volts the display was not visible. We solved the problem by connecting the LCD pin 3 to PIC24F pin 8(ground). The LCD was now visible on any voltage value. 
 
 ###Part2:
-The pins for PWM were not working properly and the issue was solved by testing different pins. For example some of the non-working pins were: 4,5,9,10,11,21.
+The pins for PWM were not working properly and the issue was solved by testing different pins by trial and error. For example some of the non-working pins were: 4,5,9,10,11,21.
