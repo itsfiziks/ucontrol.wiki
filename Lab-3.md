@@ -40,3 +40,4 @@ LCD contrast was controlled by the potentiometer and when the potentiometer volt
 
 ###Part2:
 The pins for PWM were not working properly and the issue was solved by testing different pins by trial and error. For example, some of the non-working pins were: 4,5,9,10,11,21.
+Final working pins were 17,7.
