@@ -31,7 +31,8 @@ Another problem we had was controlling the LCD contrast. The LCD contrast was co
 
 ###Part2:
 Pin17(PWM)controls the left wheel speed and does not work correctly when pickit 3 is connected to J6. No voltage was detected on pin 17 when pickit 3 is connected. When programming the device, make sure you programmed it on stand-alone mode and remove the pickit3. Here are the procedures that we used to program it in stand-alone mode:
-(LAB 0) Procedures:
+
+*(LAB 0) Procedures:
 1.	Place SW2 on the 16-Bit 28-Pin Starter Development Board is in the “PROGRAM” position. 
 2.	Click on to program your device 
 3.	Once programming is complete, SW2 must be switched back to the “USB/Debug” position for UART communication via the USB bridge. Otherwise, nothing will appear in your terminal. 
