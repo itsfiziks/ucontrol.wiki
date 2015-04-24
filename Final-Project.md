@@ -1,10 +1,10 @@
 # Final Project
 Please include the final project wiki here.
 
-Team 202 Jumpy signal values
+**Team 202 Jumpy signal values**
 
 We have been having issues with the signals coming from the infrared sensors containing a lot of noise when it arrives at the pic. We also are unable to identify where exactly the problem is coming from, although we suspect somewhere in the hardware. However, we're pretty burnt out on debugging the hardware so we have settled on trying to correct this problem in our software. The current plan (that pun is for you, Noel) is to construct an array that will take in the values from the IR sensors and average them over a certain period of time. We will use this value for our calculation to determine the course of our robot. However, we have yet to fully integrate this idea, so it may not work. We know you all are holding your breaths to find out if our strategy works so we'll update soon.
 
-Team 202 
+**Team 202 ODC's not working for IR transmitters**
 
 In the software for part one of the final project, we used a design similar to the keypad in lab 2. In lab 2, we instantly shifted between which output row has an ODC activated. We tried to use this concept in our final, where we have the IR transmitters hooked up to ODCs, and constantly rotating through having the transmitters on. This is because our whole circuit only has signal output so that we don't use too many pins and so we don't have to integrate more pieces of hardware (OpAmps specifically) onto our vector board and we could still efficiently scan the floor for the track. However, this appeared to not be working for our design. The transmitters for some reason were always on. We later discovered that this was because the combination of IR transmitters and a Schmitt trigger were so sensitive to current that the impedance of the the ODC was not enough to stop the current from setting off the transmitter. We tried bringing the pins high and powering the transmitters straight from the PIC as opposed to the 5V from the dev board, but this yielded no results. Next, we to use an H-bridge (different from the one that is connected to the motors). This means the we can supply power to the IR circuit without using the PIC, which meant that for reason we don't understand, it performed much more reliably. We're still experimenting to see as to why this is occurring.
