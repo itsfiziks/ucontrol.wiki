@@ -27,7 +27,7 @@ Part 2
 
 Lab Part 2: Long range proximity sensor: Issues included mounting the sensor onto the robot in a stable way (zip-ties were tightened). The sensor was first tried without the use of a bypass capacitor which gave varying output voltage values that constantly changed within a small range. Adding the capacitor helped a lot and stabilized distance readings. Another issue was when the robot was supposed to spin to detect objects a certain degrees and distance away (similar to a radar) the software dictated a while loop that when entered, would use the amount of time passed while the robot has been rotating to calculate degrees rotated to note when an object was detected. The robot would spin, but upon entering the while loop, the timer to measure time passed would stop. The issue was that the same timer was used as a delay in several statements in the same project. Changing the timer used to measure milliseconds used to determine rotation degrees to be done by TMR5 resolved timer stoppage issues.
 
-Team 203 Issues with I2C and the Magnetometer:
+**Team 203 Issues with I2C and the Magnetometer:**
 
 Lab part 2: Our team intended to use the MAG3110 Magnetometer breakout board to construct a constantly updating compass to which the robot could use to orientate itself within a given space. The device, seen below.![](https://cdn.sparkfun.com//assets/parts/9/3/9/8/12670-01.jpg)
 Is a simple device that measures the local magnetic flux in a three axis system (x,y, and z). Using I2C communication and an Arduino Uno, the goal was to construct a circuit that would have the MAG3110 constantly update with the a calculated heading then direct that data back to the PIC micro-controller via I2C. This is where the problems made themselves apparent. 
